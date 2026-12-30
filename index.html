@@ -36,7 +36,10 @@
     />
     <meta name="twitter:image" content="https://jianweichuah.github.io/images/avatar.jpg" />
 
-    <link rel="icon" href="images/favicon.ico" type="image/vnd.microsoft.icon" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg?v=2" />
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png?v=2" />
+    <link rel="icon" href="images/favicon.ico?v=2" sizes="48x48" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png?v=2" />
 
     <!-- Fonts (HTTPS) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -46,7 +49,7 @@
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="css/site.css?v=2" />
+    <link rel="stylesheet" href="css/site.css?v=3" />
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -93,7 +96,19 @@
     <header class="site-header" id="site-header">
       <div class="container nav-inner">
         <a class="brand" href="#top" aria-label="Jian Wei Chuah home">
-          <span class="brand-mark" aria-hidden="true">JC</span>
+          <svg class="brand-mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+            <defs>
+              <linearGradient id="jwc-nav-bg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#206d58" />
+                <stop offset="100%" stop-color="#134638" />
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#jwc-nav-bg)" />
+            <rect x="6.5" y="6.5" width="51" height="51" rx="11.5" fill="none" stroke="#faf8f3" stroke-opacity="0.18" stroke-width="1.2" />
+            <path d="M17.5 20.5h12M25.5 20.5v17.2a7 7 0 0 1-12.1 4.8" fill="none" stroke="#faf8f3" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M49.5 25.2a11.5 11.5 0 1 0 0 13.6" fill="none" stroke="#faf8f3" stroke-width="4.4" stroke-linecap="round" />
+            <circle cx="50" cy="14" r="2.7" fill="#e5b35e" />
+          </svg>
           <span>Jian Wei Chuah</span>
         </a>
 
