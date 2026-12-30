@@ -510,67 +510,41 @@ button {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 26px;
+  overflow: hidden;
   box-shadow: var(--shadow-md);
 }
 
-.profile-card-head {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  padding-bottom: 20px;
+.portrait-wrap {
+  position: relative;
+  aspect-ratio: 4 / 4.2;
+  overflow: hidden;
+  background: var(--bg-subtle);
   border-bottom: 1px solid var(--border);
 }
 
-.avatar-frame {
-  width: 84px;
-  height: 84px;
-  border-radius: 50%;
-  overflow: hidden;
-  flex-shrink: 0;
-  border: 2px solid var(--border);
-  background: var(--bg-subtle);
-  box-shadow: var(--shadow-sm);
-}
-
-.avatar-frame img {
+.portrait-wrap img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 14%;
+  transition: transform 500ms var(--ease);
 }
 
-.profile-card-identity h2 {
-  margin: 0 0 3px;
-  font-size: 17px;
-  font-weight: 700;
-  letter-spacing: -0.015em;
-  color: var(--text-primary);
+.profile-card:hover .portrait-wrap img {
+  transform: scale(1.02);
 }
 
-.profile-card-role {
-  margin: 0 0 4px;
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--accent-ink);
-}
-
-.profile-card-loc {
-  margin: 0;
-  font-size: 13px;
-  color: var(--text-muted);
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
+.profile-card-body {
+  padding: 20px 24px 22px;
 }
 
 .profile-facts {
-  margin: 18px 0 0;
+  margin: 0;
   padding: 0;
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 13px;
+  gap: 11px;
 }
 
 .profile-facts li {
@@ -578,12 +552,12 @@ button {
   grid-template-columns: 88px 1fr;
   gap: 12px;
   font-size: 13.5px;
-  line-height: 1.5;
+  line-height: 1.48;
 }
 
 .fact-label {
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--text-muted);
