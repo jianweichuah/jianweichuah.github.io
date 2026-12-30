@@ -209,29 +209,18 @@ button {
 }
 
 .brand-mark {
-  width: 30px;
-  height: 30px;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  display: block;
   border-radius: 8px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--text-primary);
-  color: var(--bg);
-  font-family: var(--font-serif);
-  font-size: 15px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  transition: transform 200ms var(--ease), background-color 200ms var(--ease);
+  box-shadow: 0 2px 6px -1px hsla(166, 56%, 18%, 0.28);
+  transition: transform 200ms var(--ease), box-shadow 200ms var(--ease);
 }
 
 .brand:hover .brand-mark {
-  transform: translateY(-1px);
-  background: var(--accent);
-  color: #ffffff;
-}
-
-[data-theme="dark"] .brand:hover .brand-mark {
-  color: hsl(220, 18%, 10%);
+  transform: translateY(-1px) scale(1.03);
+  box-shadow: 0 4px 10px -2px hsla(166, 56%, 18%, 0.36);
 }
 
 .nav-links {
