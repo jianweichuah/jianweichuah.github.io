@@ -510,32 +510,39 @@ button {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  overflow: hidden;
+  padding: 32px 26px 26px;
   box-shadow: var(--shadow-md);
 }
 
 .portrait-wrap {
-  position: relative;
-  aspect-ratio: 4 / 4.2;
+  width: 184px;
+  height: 184px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto 24px;
+  border-radius: 50%;
   overflow: hidden;
   background: var(--bg-subtle);
-  border-bottom: 1px solid var(--border);
+  border: 3px solid var(--surface);
+  box-shadow: 0 0 0 1px var(--border), var(--shadow-md);
 }
 
 .portrait-wrap img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 14%;
-  transition: transform 500ms var(--ease);
+  object-position: center;
+  border-radius: 50%;
+  transition: transform 420ms var(--ease);
 }
 
 .profile-card:hover .portrait-wrap img {
-  transform: scale(1.02);
+  transform: scale(1.03);
 }
 
 .profile-card-body {
-  padding: 20px 24px 22px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
 }
 
 .profile-facts {
