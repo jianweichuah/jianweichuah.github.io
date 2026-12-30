@@ -1,590 +1,1078 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Jian Wei Chuah</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jian Wei Chuah — Senior Software Engineer</title>
+    <meta
+      name="description"
+      content="Jian Wei Chuah is a Senior Software Engineer and Tech Lead at Google Pay in Singapore. Founding engineer of Tez (Google Pay India), previously at Amazon and University of Toronto."
+    />
+    <meta
+      name="keywords"
+      content="Jian Wei Chuah, Software Engineer, Senior Software Engineer, Google Pay, Singapore, Flutter, Android, Distributed Systems, Amazon, University of Toronto"
+    />
+    <meta name="author" content="Jian Wei Chuah" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://jianweichuah.github.io/" />
 
-    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="description" content="Jian Wei Chuah's personal site. A software engineer - current Googler, former Amazonian.">
-    <meta name="keywords" content="Jian, jianweichuah, Jian Wei Chuah, Software Developer, Software Engineer">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="author" content="Jian Wei Chuah">
-    <meta name="robots" content="index, follow">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jianweichuah.github.io/" />
+    <meta property="og:title" content="Jian Wei Chuah — Senior Software Engineer" />
+    <meta
+      property="og:description"
+      content="Senior Software Engineer & Tech Lead at Google Pay in Singapore. Founding team of Tez (Google Pay India), previously at Amazon."
+    />
+    <meta property="og:image" content="https://jianweichuah.github.io/images/avatar.jpg" />
 
-    <link href="images/favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon" />
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:creator" content="@jianweichuah" />
+    <meta name="twitter:title" content="Jian Wei Chuah — Senior Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Senior Software Engineer & Tech Lead at Google Pay in Singapore."
+    />
+    <meta name="twitter:image" content="https://jianweichuah.github.io/images/avatar.jpg" />
 
-    <!-- <link rel="stylesheet" href="css/index.css"/>
-    <link rel="stylesheet" href="css/contactform.css"/>
-    <link rel="stylesheet" href="css/nprogress.css"/> -->
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="css/bootstrap.min.css"/>
+    <link rel="icon" href="images/favicon.ico" type="image/vnd.microsoft.icon" />
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/projects.css"/>
-    <link rel="stylesheet" href="css/timeline.css"/>
-    <link rel="stylesheet" href="css/main.css">
+    <!-- Fonts (HTTPS) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
-    <!-- Customm fonts -->
-    <link href="font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
-    <link href='http://fonts.googleapis.com/css?family=Droid+Serif|Open+Sans:400,700' rel='stylesheet' type='text/css'>
-    <link href="http://fonts.googleapis.com/css?family=Merienda+One" rel="stylesheet" type="text/css">
-    
+    <link rel="stylesheet" href="css/site.css" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jian Wei Chuah",
+        "url": "https://jianweichuah.github.io/",
+        "image": "https://jianweichuah.github.io/images/avatar.jpg",
+        "jobTitle": "Senior Software Engineer",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Google"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Toronto"
+        },
+        "sameAs": [
+          "https://github.com/jianweichuah",
+          "https://www.linkedin.com/in/jianweichuah",
+          "https://twitter.com/jianweichuah",
+          "https://stackoverflow.com/users/1552862/jianweichuah"
+        ]
+      }
+    </script>
+
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16842777994"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW-16842777994'); </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16842777994"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "AW-16842777994");
+    </script>
   </head>
-  <body id="page-top" class="index">
+
+  <body id="top">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <!-- Navigation -->
-    <nav class="navbar navbar-default navbar-fixed-top">
-        <div class="container">
-            <!-- Brand and toggle get grouped for better mobile display -->
-            <div class="navbar-header page-scroll">
-                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-                    <span class="sr-only">Toggle navigation</span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                </button>
-                <a class="navbar-brand" href="#page-top">Jian Wei Chuah</a>
-            </div>
+    <header class="site-header" id="site-header">
+      <div class="container nav-inner">
+        <a class="brand" href="#top" aria-label="Jian Wei Chuah home">
+          <span class="brand-mark" aria-hidden="true">JC</span>
+          <span>Jian Wei Chuah</span>
+        </a>
 
-            <!-- Collect the nav links, forms, and other content for toggling -->
-            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-                <ul class="nav navbar-nav navbar-right">
-                    <li class="hidden">
-                        <a href="#page-top"></a>
-                    </li>
-                    <li class="page-scroll">
-                        <a href="docs/JianWeiChuah_Resume.pdf">Resume</a>
-                    </li>
-                    <li class="page-scroll">
-                        <a href="#timeline">Timeline</a>
-                    </li>
-                    <li class="page-scroll">
-                        <a href="#projects">Projects</a>
-                    </li>
-                </ul>
-            </div>
-            <!-- /.navbar-collapse -->
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="#experience">Experience</a></li>
+            <li><a class="nav-link" href="#projects">Projects</a></li>
+            <li><a class="nav-link" href="#education">Education</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a
+            class="nav-resume"
+            href="docs/JianWeiChuah_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            id="nav-resume-link"
+          >
+            <span>Resume</span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7" />
+              <path d="M7 7h10v10" />
+            </svg>
+          </a>
+
+          <button
+            type="button"
+            class="icon-btn"
+            id="theme-toggle"
+            aria-label="Switch to dark theme"
+            aria-pressed="false"
+            title="Toggle color theme"
+          >
+            <svg class="theme-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+            <svg class="theme-icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2" />
+              <path d="M12 20v2" />
+              <path d="m4.93 4.93 1.41 1.41" />
+              <path d="m17.66 17.66 1.41 1.41" />
+              <path d="M2 12h2" />
+              <path d="M20 12h2" />
+              <path d="m6.34 17.66-1.41 1.41" />
+              <path d="m19.07 4.93-1.41 1.41" />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="icon-btn mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" x2="20" y1="7" y2="7" />
+              <line x1="4" x2="20" y1="12" y2="12" />
+              <line x1="4" x2="20" y1="17" y2="17" />
+            </svg>
+          </button>
         </div>
-        <!-- /.container-fluid -->
-    </nav>
+      </div>
 
-    <!-- Header -->
-    <header>
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <img class="avatar" src="images/avatar.jpg" alt="">
-                    <div class="intro-text">
-                        <span class="name">Jian Wei Chuah</span>
-                        <hr class="star-light">
-                        <span class="skills">Software Engineer - Currently @ Google</span>
-                    </div>
-                    <div class="row">
-                    <div class="footer-col col-centered">
-                          <ul class="list-inline">
-                              <li>
-                                  <a href="https://twitter.com/jianweichuah" class="btn-social btn-outline"><i class="fa fa-fw fa-twitter"></i></a>
-                              </li>
-                              <li>
-                                  <a href="https://github.com/jianweichuah" class="btn-social btn-outline"><i class="fa fa-fw fa-github"></i></a>
-                              </li>
-                              <li>
-                                  <a href="https://www.linkedin.com/in/jianweichuah" class="btn-social btn-outline"><i class="fa fa-fw fa-linkedin"></i></a>
-                              </li>
-                              <li>
-                                  <a href="http://stackoverflow.com/users/1552862/jianweichuah" class="btn-social btn-outline"><i class="fa fa-fw fa-stack-overflow"></i></a>
-                              </li>
-                              <li>
-                                  <a href="mailto:jianweichuah@gmail.com?subject=Hello Jian!&body=Hi,I found you from your personal website." class="btn-social btn-outline"><i class="fa fa-fw fa-envelope"></i></a>
-                              </li>
-                          </ul>
-                      </div>
-                  </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- Timeline -->
-    <section id="timeline">
-      <div class="container">
-        <ul class="timeline" >
+      <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+        <ul class="mobile-drawer-links">
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
           <li>
-            <div class="timeline-badge">
-              <a><img src="images/baby.jpg" alt="Picture"></a>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4 class="timeline-title">Born</h4>
-              </div>
-              <span class="timeline-date">1991</span>
-            </div>
-          </li>
-
-          <li class="timeline-inverted">
-            <div class="timeline-badge">
-              <a href="http://www.ece.utoronto.ca/" target="_blank">
-                <img src="images/UofT.jpg" alt="UofT">
-              </a>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <div class="accordion-group">
-                  <div class="accordion-heading">
-                    <a class="accordion-toggle timeline-title" data-toggle="collapse" href="#collapseOne">
-                      <h4 class="timeline-title">Started school at the University of Toronto</h4>
-                    </a>
-                  </div>
-                  <div id="collapseOne" class="accordion-body collapse">
-                    <div class="accordion-inner">
-                      September, 2010 - June, 2015 <br/>
-                      Bachelor of Applied Science (B.A.Sc.) with High Honours <br/>
-                      Computer Engineering, Minoring in Engineering Business -  CGPA: 3.83/4.0 <br/>
-                      Honors:
-                      <ul>
-                        <li type="disc">University of Toront Scholar</li>
-                        <li type="disc">Dean's Honors Roll</li>
-                        <li type="disc">Engineering Alumni Centennial Admission Scholarship</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <span class="timeline-date">2010</span>
-            </div>
-          </li>
-
-          <li>
-            <div class="timeline-badge">
-              <a href="http://www.pentamaster.com.my/" target="_blank">
-                <img src="images/Pentamaster.jpg" alt="Pentamaster">
-              </a>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <div class="accordion-group">
-                  <div class="accordion-heading">
-                    <a class="accordion-toggle timeline-title" data-toggle="collapse" href="#collapseTwo">
-                      <h4 class="timeline-title">Interned at Pentamaster Technology, Malaysia</h4>
-                    </a>
-                  </div>
-                  <div id="collapseTwo" class="accordion-body collapse">
-                    <div class="accordion-inner">
-                      June, 2011 - August, 2011 <br/>
-                      <ul>
-                        <li type="disc">Designed automated quality check stations to check for defects of the products manufactured.</li>
-                        <li type="disc">Assembled CPUs, created backup files and installed OS for computers to be used on the machines.</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <span class="timeline-date">2011</span>
-            </div>
-          </li>
-
-          <li class="timeline-inverted">
-            <div class="timeline-badge">
-              <a href="http://www.multimedia-computing.de/wiki/Home" target="_blank">
-                <img src="images/UofAugsburg.jpg" alt="UofAugsburg">
-              </a>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <div class="accordion-group">
-                  <div class="accordion-heading">
-                    <a class="accordion-toggle timeline-title" data-toggle="collapse" href="#collapseThree">
-                      <h4 class="timeline-title">Summer Research at University of Augsburg, Germany</h4>
-                    </a>
-                  </div>
-                  <div id="collapseThree" class="accordion-body collapse">
-                    <div class="accordion-inner">
-                      May, 2012 - August, 2012 <br/>
-                      <ul>
-                        <li type="disc">Researched on object detection and segmentation with the research team which involved coding in Microsoft Visual C++ and Matlab. </li>
-                        <li type="disc">Implemented visualizations for the object detection system that enabled the evaluations of different detection methods.</li>
-                        <li type="disc">Brainstormed ideas, read research papers, and implemented different approaches to optimize the detector.</li>
-                        <li type="disc">Successfully increased the performance of the detector.</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <span class="timeline-date">2012</span>
-            </div>
-          </li>
-
-          <li>
-            <div class="timeline-badge">
-              <a href="http://www.techvibes.com/blog/legendary-nights-out-with-electric-courage-2012-04-30" target="_blank">
-                <img src="images/ElectricCourage.jpg" alt="ElectricCourage">
-              </a>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <div class="accordion-group">
-                  <div class="accordion-heading">
-                    <a class="accordion-toggle timeline-title" data-toggle="collapse" href="#collapseFour">
-                      <h4 class="timeline-title">Interned at Next Mobile Inc., Toronto, Canada</h4>
-                    </a>
-                  </div>
-                  <div id="collapseFour" class="accordion-body collapse">
-                    <div class="accordion-inner">
-                      May, 2012 - September, 2012 <br/>
-                      <ul>
-                        <li type="disc">Electric Courage helps people build connections real time by giving people the ability to post on a location’s virtual wall or private message anyone at the same location at the same time.</li>
-                        <li type="disc">Assumed full responsibility of the design and development of the Blackberry Application of the company’s social networking application from scratch.</li>
-                        <li type="disc">Integrated Facebook and Twitter login, employed location services and API calls to company’s server.</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <span class="timeline-date">2012</span>
-            </div>
-          </li>
-
-          <li class="timeline-inverted">
-            <div class="timeline-badge">
-              <a href="http://www.marinsoftware.com/" target="_blank">
-                <img src="images/MarinSoftware.jpg" alt="MarinSoftware">
-              </a>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <div class="accordion-group">
-                  <div class="accordion-heading">
-                    <a class="accordion-toggle timeline-title" data-toggle="collapse" href="#collapseFive">
-                      <h4 class="timeline-title">Joined Marin Software Inc., San Francisco, USA</h4>
-                    </a>
-                  </div>
-                  <div id="collapseFive" class="accordion-body collapse">
-                    <div class="accordion-inner">
-                      May, 2013 - May, 2014 <br/>
-                      <ul>
-                        <li type="disc">Developed backend code in Java for Marin Software’s Online Advertising Management Platform as part of the URL Builder pod including writing unit tests using JUnit and Mockito.</li>
-                        <li type="disc">Enhanced URL building features in the Marin App to support self-onboarding of customers.</li>
-                        <li type="disc">Reduced significant time and increased reliability in resolving data discrepancies by building an automated asynchronous tracking URL validation system that processes millions of ads daily.</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <span class="timeline-date">2013</span>
-            </div>
-          </li>
-
-          <li>
-            <div class="timeline-badge">
-              <a href="http://startupschool.org/" target="_blank">
-                <img src="images/YCombinator.jpg" alt="YCombinator">
-              </a>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <div class="accordion-group">
-                  <div class="accordion-heading">
-                    <a class="accordion-toggle timeline-title" data-toggle="collapse" href="#collapseSix">
-                      <h4 class="timeline-title">Attended Startup School, Y Combinator</h4>
-                    </a>
-                  </div>
-                  <div id="collapseSix" class="accordion-body collapse">
-                    <div class="accordion-inner">
-                      May, 2013 - May, 2014 <br/>
-                      Startup School is a one day conference where you'll hear stories and practical advice from founders and investors. Learn how they got started, what went wrong, what surprised them, and what happened as their companies grew.
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <span class="timeline-date">2013</span>
-            </div>
-          </li>
-
-          <li class="timeline-inverted">
-            <div class="timeline-badge">
-              <a href="http://www.angelhack.com" target="_blank">
-                <img src="images/AngelHack.jpg" alt="AngelHack">
-              </a>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <div class="accordion-group">
-                  <div class="accordion-heading">
-                    <a class="accordion-toggle timeline-title" data-toggle="collapse" href="#collapseSeven">
-                      <h4 class="timeline-title">Top 5 finalists at AngelHack Kuala Lumpur Hackathon</h4>
-                    </a>
-                  </div>
-                  <div id="collapseSeven" class="accordion-body collapse">
-                    <div class="accordion-inner">
-                      June, 2014 <br/>
-                      <ul>
-                        <li type="disc">Created in 24 hours in a group of 5 an iOS e-commerce, social networking app for a better online shopping experience.</li>
-                        <li type="disc">Backend server code written in Ruby on Rails, Mobile iOS app written in C# using Xamarin and iOS SDK.</li>
-                        <li type="disc">Top 10 finalists among 50 teams.</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <span class="timeline-date">2014</span>
-            </div>
-          </li>
-
-          <li>
-            <div class="timeline-badge">
-              <a href="https://uofthacks.com/" target="_blank">
-                <img src="images/UofTHacks.png" alt="UofTHacks">
-              </a>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <div class="accordion-group">
-                  <div class="accordion-heading">
-                    <a class="accordion-toggle timeline-title" data-toggle="collapse" href="#collapseEight">
-                      <h4 class="timeline-title">Top 5 finalists at UofTHacks Hackathon</h4>
-                    </a>
-                  </div>
-                  <div id="collapseEight" class="accordion-body collapse">
-                    <div class="accordion-inner">
-                      January, 2015 <br/>
-                      <ul>
-                        <li type="disc">A collaborative note-taking web app that allows users to take notes while watching YouTube videos.</li>
-                        <li type="disc">Top 5 out of 112 participating teams to present on stage at the closing ceremony.</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <span class="timeline-date">2015</span>
-            </div>
-          </li>
-
-          <li class="timeline-inverted">
-            <div class="timeline-badge">
-              <a href="http://www.amazon.com/" target="_blank">
-                <img src="images/amazon.png" alt="Amazon">
-              </a>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <div class="accordion-group">
-                  <div class="accordion-heading">
-                    <a class="accordion-toggle timeline-title" data-toggle="collapse" href="#collapseNine">
-                      <h4 class="timeline-title">Started working at Amazon.com</h4>
-                    </a>
-                  </div>
-                  <div id="collapseNine" class="accordion-body collapse">
-                    <div class="accordion-inner">
-                      June, 2015 <br/>
-                      Amazon Fulfillment Technologies.
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <span class="timeline-date">2015</span>
-            </div>
-          </li>
-
-          <li>
-            <div class="timeline-badge">
-              <a href="https://www.google.com/" target="_blank">
-                <img src="images/google.png" alt="Google">
-              </a>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <div class="accordion-group">
-                  <div class="accordion-heading">
-                    <a class="accordion-toggle timeline-title" data-toggle="collapse" href="#collapseTen">
-                      <h4 class="timeline-title">Started working at Google</h4>
-                    </a>
-                  </div>
-                  <div id="collapseTen" class="accordion-body collapse">
-                    <div class="accordion-inner">
-                      June, 2016 <br/>
-                      Next Billion Users.
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <span class="timeline-date">2016</span>
-            </div>
+            <a href="docs/JianWeiChuah_Resume.pdf" target="_blank" rel="noopener noreferrer">
+              <span>Resume (PDF)</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </a>
           </li>
         </ul>
       </div>
-    </section>
+    </header>
 
-    <!-- Projects section -->
-    <section class="projects" id="projects">
-      <div class="container">
-        <div class="row">
-            <div class="col-lg-12 text-center">
-                <h2 style="color: #2c3e50;">Open Source Projects</h2>
-                <hr class="star-primary">
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-grid">
+            <div>
+              <p class="eyebrow">Senior Software Engineer · Singapore</p>
+              <h1 class="hero-title">Jian Wei Chuah</h1>
+              <p class="hero-lead">
+                <strong>Tech Lead at Google Pay</strong>, building consumer payment products and
+                scalable infrastructure across Singapore, India, and the United States.
+              </p>
+              <p class="hero-sublead">
+                Founding engineer behind Tez (Google Pay India), PayNow integration, Bill Split,
+                and Google Pay's Flutter rewrite. Previously scaled fulfillment catalog systems at
+                Amazon in Toronto and studied Computer Engineering at the University of Toronto.
+              </p>
+
+              <div class="hero-cta-row">
+                <a
+                  class="btn btn-primary"
+                  href="docs/JianWeiChuah_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="hero-resume-btn"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <polyline points="14 2 14 8 20 8" />
+                    <line x1="16" y1="13" x2="8" y2="13" />
+                    <line x1="16" y1="17" x2="8" y2="17" />
+                  </svg>
+                  <span>View Resume</span>
+                </a>
+                <a class="btn btn-secondary" href="#contact" id="hero-contact-btn">
+                  <span>Get in Touch</span>
+                </a>
+              </div>
+
+              <div class="social-row" aria-label="Social links">
+                <a
+                  class="social-link"
+                  href="https://github.com/jianweichuah"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.97 10.97 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.77-.01 3.15 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a
+                  class="social-link"
+                  href="https://www.linkedin.com/in/jianweichuah"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+                <a
+                  class="social-link"
+                  href="https://twitter.com/jianweichuah"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                  </svg>
+                  <span>X</span>
+                </a>
+                <a
+                  class="social-link"
+                  href="https://stackoverflow.com/users/1552862/jianweichuah"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M17.36 20.2v-5.38h1.79V22H3v-7.18h1.8v5.38h12.56ZM6.77 14.32l.37-1.76 8.79 1.85-.37 1.76-8.79-1.85Zm1.16-4.21.76-1.62 8.14 3.78-.76 1.62-8.14-3.78Zm2.26-3.99 1.15-1.38 6.9 5.76-1.15 1.37-6.9-5.75Zm4.45-4.25L20 9.08l-1.44 1.07-5.36-7.21 1.44-1.07ZM6.59 18.41v-1.8h8.98v1.8H6.59Z" />
+                  </svg>
+                  <span>Stack Overflow</span>
+                </a>
+                <a class="social-link" href="mailto:jianweichuah@gmail.com">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  <span>Email</span>
+                </a>
+              </div>
             </div>
+
+            <!-- Profile Snapshot Card -->
+            <aside class="profile-card" aria-label="Profile overview">
+              <div class="profile-card-head">
+                <div class="avatar-frame">
+                  <img
+                    src="images/avatar.jpg"
+                    alt="Portrait of Jian Wei Chuah"
+                    width="84"
+                    height="84"
+                  />
+                </div>
+                <div class="profile-card-identity">
+                  <h2>Jian Wei Chuah</h2>
+                  <p class="profile-card-role">Senior Software Engineer</p>
+                  <p class="profile-card-loc">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                    <span>Singapore</span>
+                  </p>
+                </div>
+              </div>
+
+              <ul class="profile-facts">
+                <li>
+                  <span class="fact-label">Current</span>
+                  <span class="fact-value">Google Pay <span>· Tech Lead</span></span>
+                </li>
+                <li>
+                  <span class="fact-label">Previous</span>
+                  <span class="fact-value">Amazon <span>· Marin Software</span></span>
+                </li>
+                <li>
+                  <span class="fact-label">Education</span>
+                  <span class="fact-value">University of Toronto <span>· B.A.Sc. High Honours</span></span>
+                </li>
+                <li>
+                  <span class="fact-label">Focus</span>
+                  <span class="fact-value">Payments, Flutter, Android &amp; Backend Systems</span>
+                </li>
+              </ul>
+            </aside>
+          </div>
+
+          <!-- Highlights Strip -->
+          <div class="highlights-strip reveal" aria-label="Career highlights">
+            <div class="highlight-item">
+              <span class="highlight-value">125M+</span>
+              <span class="highlight-label">Monthly active users on Google Pay India (founding team)</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-value">3 Markets</span>
+              <span class="highlight-label">Products shipped across India, Singapore &amp; the US</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-value">55+</span>
+              <span class="highlight-label">Technical interviews conducted at Google</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-value">37</span>
+              <span class="highlight-label">Internal awards &amp; recognition bonuses</span>
+            </div>
+          </div>
         </div>
+      </section>
 
-        <div class="row">
-          <div class="col-lg-4 col-md-6 col-sm-8">
-            <div class="thumbnail">
-              <img class="project-img" src="images/miniyoutube_screenshot.png" alt="Mini YouTube">
-              <div class="project-logo">
-                  <img src="images/miniyoutube_logo.png" width="30%"/>
-              </div>
-              <div class="caption">
-                <h3>Mini YouTube</h3>
-                <span class="rating">★★★★★</span>
-                <p class="rating-description">Chrome Web Store Rating</p>
-                <p>A Chrome Extension that lets you watch YouTube video while you scroll to read comments.</p>
-                <p>
-                    <span class="badge">jQuery</span>
-                    <span class="badge">JavaScript</span>
-                    <span class="badge">Chrome Extension</span>
-                    <span class="badge">CSS3</span>
-                    <span class="badge">HTML5</span>
-                </p>
-                <p>
-                    <a href="https://jianweichuah.github.io/miniyoutube" class="btn btn-default" role="button">
-                        <img src="images/view-icon.png" width="16px"/>View Project
-                    </a>
-                    <a href="https://github.com/jianweichuah/miniyoutube" class="btn btn-default" role="button">
-                        <img src="images/github-icon.png" width="16px"/>View Code
-                    </a>
-                </p>
-              </div>
+      <!-- Experience Section -->
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">Career</p>
+              <h2 class="section-title">Experience</h2>
+              <p class="section-desc">
+                Building high-scale consumer fintech, fulfillment infrastructure, and software
+                products across Singapore, Canada, the US, and Germany.
+              </p>
+            </div>
+
+            <div class="filter-group" role="group" aria-label="Filter experience">
+              <button
+                type="button"
+                class="filter-btn is-active"
+                data-exp-filter="all"
+                aria-pressed="true"
+                id="filter-exp-all"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-exp-filter="fulltime"
+                aria-pressed="false"
+                id="filter-exp-fulltime"
+              >
+                Full-Time
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-exp-filter="early"
+                aria-pressed="false"
+                id="filter-exp-early"
+              >
+                Internships &amp; Research
+              </button>
             </div>
           </div>
 
-          <div class="col-lg-4 col-md-6 col-sm-8">
-            <div class="thumbnail">
-              <img class="project-img" src="images/notenodes_screenshot.png" alt="NoteNodes">
-              <div class="project-logo">
-                  <img id="notenodes" src="images/UofTHacks2.png" width="20%"/>
+          <div class="experience-list">
+            <!-- Google Pay -->
+            <article class="exp-card exp-card-featured reveal" data-exp-category="fulltime">
+              <div class="exp-top">
+                <div class="exp-org-wrap">
+                  <div class="exp-logo">
+                    <img src="images/google.png" alt="Google logo" width="36" height="36" />
+                  </div>
+                  <div>
+                    <h3 class="exp-company">Google Pay</h3>
+                    <p class="exp-role-single">Next Billion Users &amp; Global Payments</p>
+                  </div>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-dates">Jun 2016 — Present</span>
+                  <span class="exp-location">Singapore</span>
+                </div>
               </div>
-              <div class="caption">
-                <h3 style="margin-bottom: 6%;">NoteNodes</h3>
-                <span class="achievement">Top 5 finalists @ UofTHacks</span>
-                <p class="rating-description"></p>
-                <br/>
-                <p>A collaborative note-taking web app that allows users to take notes while watching YouTube videos.</p>
-                <p>
-                    <span class="badge">Django</span>
-                    <span class="badge">Python</span>
-                    <span class="badge">Heroku</span>
-                    <span class="badge">JavaScript</span>
-                    <span class="badge">VideoJS</span>
-                    <span class="badge">VelocityJS</span>
-                    <span class="badge">HTML5</span>
-                    <span class="badge">CSS3</span>
-                    <span class="badge">PostgreSQL</span>
-                </p>
-                <p>
-                    <a href="https://notenodes.herokuapp.com/" class="btn btn-default" role="button">
-                        <img src="images/view-icon.png" width="16px"/>View Project
-                    </a>
-                    <a href="https://github.com/AndyF/notenodes" class="btn btn-default" role="button">
-                        <img src="images/github-icon.png" width="16px"/>View Code
-                    </a>
-                </p>
-              </div>
-            </div>
-          </div>
 
-          <div class="col-lg-4 col-md-6 col-sm-8">
-            <div class="thumbnail">
-              <img class="project-img" src="images/minifacebook_screenshot.png" alt="Mini Facebook">
-              <div class="project-logo">
-                  <img src="images/minifacebook_logo.png" width="30%"/>
-              </div>
-              <div class="caption">
-                <h3>Mini Facebook</h3>
-                <span class="rating">★★★★★</span>
-                <p class="rating-description">Chrome Web Store Rating</p>
-                <p>A Chrome Extension that lets you watch videos while you scroll through Facebook.</p>
-                <p>
-                    <span class="badge">jQuery</span>
-                    <span class="badge">JavaScript</span>
-                    <span class="badge">Chrome Extension</span>
-                    <span class="badge">CSS3</span>
-                    <span class="badge">HTML5</span>
-                </p>
-                <p>
-                    <a href="https://chrome.google.com/webstore/detail/mini-facebook/ojfhdmbkbfeblfemipgndpbnofhhpmgd" class="btn btn-default" class="btn btn-default" role="button">
-                        <img src="images/view-icon.png" width="16px"/>View Project
-                    </a>
-                    <a href="https://github.com/jianweichuah/minifacebook" class="btn btn-default" role="button">
-                        <img src="images/github-icon.png" width="16px"/>View Code
-                    </a>
-                </p>
-              </div>
-            </div>
-          </div>
+              <div class="role-track">
+                <div class="role-step">
+                  <div class="role-step-header">
+                    <h4 class="role-step-title">Senior Software Engineer &amp; Tech Lead</h4>
+                    <span class="role-step-period">Oct 2020 — Present</span>
+                  </div>
+                  <ul class="exp-bullets">
+                    <li>
+                      <strong>Tech lead of a 7-engineer team</strong> driving user growth in
+                      Singapore (since 2019) and Rest of World expansion.
+                    </li>
+                    <li>
+                      Conducted <strong>55+ technical interviews</strong> and received
+                      <strong>37 internal awards and bonuses</strong> for technical leadership and
+                      product impact.
+                    </li>
+                  </ul>
+                </div>
 
-          <div class="col-lg-4 col-md-6 col-sm-8">
-            <div class="thumbnail">
-              <img class="project-img" src="images/githubshowcase_screenshot.png" alt="GitHub Showcase">
-              <div class="project-logo">
-              </div>
-              <div class="caption">
-                <h3>GitHub Showcase</h3>
-                <p>A web application that showcases GitHub profiles.</p>
-                <p>
-                    <span class="badge">GitHub API</span>
-                    <span class="badge">JavaScript</span>
-                    <span class="badge">AngularJS</span>
-                    <span class="badge">CSS3</span>
-                    <span class="badge">HTML5</span>
-                </p>
-                <p>
-                    <a href="https://jianweichuah.github.io/miniyoutube" class="btn btn-default" class="btn btn-default" role="button">
-                        <img src="images/view-icon.png" width="16px"/>View Project
-                    </a>
-                    <a href="https://github.com/jianweichuah/showcase" class="btn btn-default" role="button">
-                        <img src="images/github-icon.png" width="16px"/>View Code
-                    </a>
-                </p>
-              </div>
-            </div>
-          </div>
+                <div class="role-step">
+                  <div class="role-step-header">
+                    <h4 class="role-step-title">Software Engineer III</h4>
+                    <span class="role-step-period">Oct 2017 — Oct 2020</span>
+                  </div>
+                  <ul class="exp-bullets">
+                    <li>
+                      Founding member of the team that launched <strong>Bill Payments and Mobile Recharge</strong>
+                      in India (2018), which grew into the primary revenue stream for Google Pay India.
+                    </li>
+                    <li>
+                      Spearheaded account modeling, <strong>PayNow integration</strong>, and the
+                      <strong>Flutter rewrite</strong> unifying Google Pay India and Android Pay —
+                      launched in Singapore and the US in 2020.
+                    </li>
+                    <li>
+                      Founded, architected, and led a team of 3 engineers to build and launch
+                      <strong>Bill Split</strong> in Singapore and the US.
+                    </li>
+                  </ul>
+                </div>
 
+                <div class="role-step">
+                  <div class="role-step-header">
+                    <h4 class="role-step-title">Software Engineer II</h4>
+                    <span class="role-step-period">Jun 2016 — Oct 2017</span>
+                  </div>
+                  <ul class="exp-bullets">
+                    <li>
+                      Member of the <strong>founding team</strong> that built the product from
+                      scratch in 2016, launching in September 2017 as <strong>Tez</strong> and
+                      rebranding to <strong>Google Pay</strong> (scaling to 125M+ monthly active
+                      users in India).
+                    </li>
+                    <li>
+                      Engineered core Android native and backend server components across core
+                      payment flows, onboarding, payment method management, <strong>UPI</strong>
+                      integration, and <strong>Audio QR</strong>.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="tag-row">
+                <span class="tag">Flutter</span>
+                <span class="tag">Dart</span>
+                <span class="tag">Android</span>
+                <span class="tag">Java</span>
+                <span class="tag">Go</span>
+                <span class="tag">UPI / PayNow</span>
+                <span class="tag">Distributed Systems</span>
+              </div>
+            </article>
+
+            <!-- Amazon -->
+            <article class="exp-card reveal" data-exp-category="fulltime">
+              <div class="exp-top">
+                <div class="exp-org-wrap">
+                  <div class="exp-logo">
+                    <img src="images/amazon.png" alt="Amazon logo" width="36" height="36" />
+                  </div>
+                  <div>
+                    <h3 class="exp-company">Amazon</h3>
+                    <p class="exp-role-single">Software Development Engineer · Amazon Fulfillment Technologies</p>
+                  </div>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-dates">Jun 2015 — Jun 2016</span>
+                  <span class="exp-location">Toronto, Canada</span>
+                </div>
+              </div>
+
+              <ul class="exp-bullets">
+                <li>
+                  Built, maintained, and scaled platform services delivering product information
+                  required across global fulfillment center operations.
+                </li>
+                <li>
+                  Designed and implemented a <strong>caching layer for a catalog service</strong>,
+                  reducing end-to-end service latency by <strong>3×</strong>.
+                </li>
+              </ul>
+
+              <div class="tag-row">
+                <span class="tag">Java</span>
+                <span class="tag">Ruby</span>
+                <span class="tag">AngularJS</span>
+                <span class="tag">AWS</span>
+                <span class="tag">Caching</span>
+              </div>
+            </article>
+
+            <!-- Marin Software -->
+            <article class="exp-card reveal" data-exp-category="early">
+              <div class="exp-top">
+                <div class="exp-org-wrap">
+                  <div class="exp-logo">
+                    <img src="images/MarinSoftware.jpg" alt="Marin Software logo" width="36" height="36" />
+                  </div>
+                  <div>
+                    <h3 class="exp-company">Marin Software</h3>
+                    <p class="exp-role-single">Software Engineer Intern · URL Builder Pod</p>
+                  </div>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-dates">May 2013 — May 2014</span>
+                  <span class="exp-location">San Francisco, USA</span>
+                </div>
+              </div>
+
+              <ul class="exp-bullets">
+                <li>
+                  Developed Java backend features for Marin Software's Online Advertising Management
+                  Platform, enabling customer self-onboarding and expanding JUnit &amp; Mockito
+                  test coverage.
+                </li>
+                <li>
+                  Architected an <strong>automated asynchronous tracking URL validation system</strong>
+                  processing <strong>millions of ads daily</strong>, improving data reliability and
+                  dramatically cutting discrepancy resolution time.
+                </li>
+              </ul>
+
+              <div class="tag-row">
+                <span class="tag">Java</span>
+                <span class="tag">JUnit</span>
+                <span class="tag">Mockito</span>
+                <span class="tag">Async Systems</span>
+              </div>
+            </article>
+
+            <!-- Next Mobile -->
+            <article class="exp-card reveal" data-exp-category="early">
+              <div class="exp-top">
+                <div class="exp-org-wrap">
+                  <div class="exp-logo">
+                    <img src="images/ElectricCourage.jpg" alt="Electric Courage logo" width="36" height="36" />
+                  </div>
+                  <div>
+                    <h3 class="exp-company">Next Mobile Inc.</h3>
+                    <p class="exp-role-single">Software Engineer Intern</p>
+                  </div>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-dates">May 2012 — Sep 2012</span>
+                  <span class="exp-location">Toronto, Canada</span>
+                </div>
+              </div>
+
+              <ul class="exp-bullets">
+                <li>
+                  Owned end-to-end design and development of the BlackBerry application for
+                  <strong>Electric Courage</strong>, a real-time location-based social networking
+                  platform.
+                </li>
+                <li>
+                  Integrated Facebook and Twitter authentication, geolocation services, and backend
+                  API communication from scratch.
+                </li>
+              </ul>
+
+              <div class="tag-row">
+                <span class="tag">Java</span>
+                <span class="tag">BlackBerry SDK</span>
+                <span class="tag">OAuth</span>
+                <span class="tag">Location Services</span>
+              </div>
+            </article>
+
+            <!-- University of Augsburg -->
+            <article class="exp-card reveal" data-exp-category="early">
+              <div class="exp-top">
+                <div class="exp-org-wrap">
+                  <div class="exp-logo">
+                    <img src="images/UofAugsburg.jpg" alt="University of Augsburg logo" width="36" height="36" />
+                  </div>
+                  <div>
+                    <h3 class="exp-company">University of Augsburg</h3>
+                    <p class="exp-role-single">Computer Vision Research Intern · DAAD Scholar</p>
+                  </div>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-dates">May 2012 — Aug 2012</span>
+                  <span class="exp-location">Augsburg, Germany</span>
+                </div>
+              </div>
+
+              <ul class="exp-bullets">
+                <li>
+                  Researched object detection and segmentation methods targeting the
+                  <strong>PASCAL VOC2007</strong> benchmark with the Multimedia Computing lab.
+                </li>
+                <li>
+                  Built evaluation visualizations and implemented algorithmic optimizations that
+                  improved overall object detection performance by <strong>30%</strong>.
+                </li>
+              </ul>
+
+              <div class="tag-row">
+                <span class="tag">Visual C++</span>
+                <span class="tag">MATLAB</span>
+                <span class="tag">Computer Vision</span>
+                <span class="tag">PASCAL VOC</span>
+              </div>
+            </article>
+
+            <!-- Pentamaster -->
+            <article class="exp-card reveal" data-exp-category="early">
+              <div class="exp-top">
+                <div class="exp-org-wrap">
+                  <div class="exp-logo">
+                    <img src="images/Pentamaster.jpg" alt="Pentamaster Technology logo" width="36" height="36" />
+                  </div>
+                  <div>
+                    <h3 class="exp-company">Pentamaster Technology</h3>
+                    <p class="exp-role-single">Engineering Intern</p>
+                  </div>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-dates">Jun 2011 — Aug 2011</span>
+                  <span class="exp-location">Penang, Malaysia</span>
+                </div>
+              </div>
+
+              <ul class="exp-bullets">
+                <li>
+                  Designed automated quality-check stations for detecting manufacturing defects and
+                  assembled, imaged, and configured control computers for production machinery.
+                </li>
+              </ul>
+
+              <div class="tag-row">
+                <span class="tag">Hardware Systems</span>
+                <span class="tag">Automation</span>
+                <span class="tag">QA Engineering</span>
+              </div>
+            </article>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">Selected Work</p>
+              <h2 class="section-title">Open Source &amp; Side Projects</h2>
+              <p class="section-desc">
+                Browser extensions, hackathon finalists, web apps, and hardware experiments built
+                to solve everyday friction.
+              </p>
+            </div>
+            <a
+              class="text-link"
+              href="https://github.com/jianweichuah?tab=repositories"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>All repositories on GitHub</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Mini YouTube -->
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img
+                  src="images/miniyoutube_screenshot.png"
+                  alt="Mini YouTube Chrome extension floating video player screenshot"
+                  decoding="async"
+                />
+              </div>
+              <div class="project-body">
+                <div class="project-head">
+                  <h3 class="project-title">Mini YouTube</h3>
+                  <span class="project-badge" title="5-star rating and 53 GitHub stars">★ 53 · 5.0 CWS</span>
+                </div>
+                <p class="project-desc">
+                  Chrome extension that floats your active YouTube video into a draggable,
+                  resizable picture-in-picture player whenever you scroll down to read comments.
+                  Featured by <em>Gadget Hacks</em> in their Top 5 Chrome Extensions for YouTube.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">Chrome Extension</span>
+                  <span class="tag">HTML5</span>
+                  <span class="tag">CSS3</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    class="text-link"
+                    href="https://jianweichuah.github.io/miniyoutube"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>Project Page</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7" />
+                      <path d="M7 7h10v10" />
+                    </svg>
+                  </a>
+                  <a
+                    class="text-link text-link-muted"
+                    href="https://github.com/jianweichuah/miniyoutube"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>Source Code</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- NoteNodes -->
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img
+                  src="images/notenodes_screenshot.png"
+                  alt="NoteNodes collaborative YouTube note-taking web app screenshot"
+                  decoding="async"
+                />
+              </div>
+              <div class="project-body">
+                <div class="project-head">
+                  <h3 class="project-title">NoteNodes</h3>
+                  <span class="project-badge project-badge-neutral">Top 5 / 112 · UofTHacks</span>
+                </div>
+                <p class="project-desc">
+                  Collaborative timestamped note-taking web application synchronized with YouTube
+                  video playback. Selected among the top 5 of 112 competing teams to demo on the
+                  closing ceremony main stage at UofTHacks.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">Python</span>
+                  <span class="tag">Django</span>
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">VideoJS</span>
+                  <span class="tag">JavaScript</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    class="text-link"
+                    href="https://github.com/AndyF/notenodes"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>View on GitHub</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7" />
+                      <path d="M7 7h10v10" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Mini Facebook -->
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img
+                  src="images/minifacebook_screenshot.png"
+                  alt="Mini Facebook floating video player extension screenshot"
+                  decoding="async"
+                />
+              </div>
+              <div class="project-body">
+                <div class="project-head">
+                  <h3 class="project-title">Mini Facebook</h3>
+                  <span class="project-badge">★ 7 · 5.0 CWS</span>
+                </div>
+                <p class="project-desc">
+                  Chrome extension that pops out Facebook feed videos into a pinned, resizable
+                  mini-player with quick size presets (S / M / L / XL) so playback continues
+                  uninterrupted while scrolling.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">Chrome Extension</span>
+                  <span class="tag">HTML5</span>
+                  <span class="tag">CSS3</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    class="text-link"
+                    href="https://github.com/jianweichuah/minifacebook"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>Source Code</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7" />
+                      <path d="M7 7h10v10" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- GitHub Showcase -->
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img
+                  src="images/githubshowcase_screenshot.png"
+                  alt="GitHub Showcase web application screenshot"
+                  decoding="async"
+                />
+              </div>
+              <div class="project-body">
+                <div class="project-head">
+                  <h3 class="project-title">GitHub Showcase</h3>
+                  <span class="project-badge project-badge-neutral">★ 9 · Web App</span>
+                </div>
+                <p class="project-desc">
+                  Client-side web application powered by the GitHub REST API that transforms any
+                  GitHub username into a clean visual showcase of repositories, stars, and forks.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">GitHub API</span>
+                  <span class="tag">AngularJS</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">CSS3</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    class="text-link"
+                    href="https://jianweichuah.github.io/showcase/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>Live Demo</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7" />
+                      <path d="M7 7h10v10" />
+                    </svg>
+                  </a>
+                  <a
+                    class="text-link text-link-muted"
+                    href="https://github.com/jianweichuah/showcase"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>Source Code</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Additional Projects -->
+          <div class="more-projects reveal">
+            <a
+              class="mini-project"
+              href="https://github.com/jianweichuah/supermario"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="mini-project-top">
+                <h3>Super Mario FPGA</h3>
+                <span class="project-badge project-badge-neutral">★ 7</span>
+              </div>
+              <p>
+                A reverse-psychology Super Mario Bros. game written from scratch in Verilog and
+                synthesized directly onto an Altera DE2 FPGA board.
+              </p>
+              <div class="mini-project-meta">
+                <span>Verilog · Altera DE2</span>
+                <span>github.com/jianweichuah/supermario ↗</span>
+              </div>
+            </a>
+
+            <a
+              class="mini-project"
+              href="https://github.com/jianweichuah/telur"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="mini-project-top">
+                <h3>Telur</h3>
+                <span class="project-badge project-badge-neutral">Wearable</span>
+              </div>
+              <p>
+                A digital pet built for your wrist — a playful Android / wearable companion
+                project written in Java.
+              </p>
+              <div class="mini-project-meta">
+                <span>Java · Wearable</span>
+                <span>github.com/jianweichuah/telur ↗</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education, Honors & Skills -->
+      <section class="section" id="education">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">Background</p>
+              <h2 class="section-title">Education, Honors &amp; Stack</h2>
+            </div>
+          </div>
+
+          <div class="two-col-grid">
+            <!-- Education & Honors -->
+            <div class="panel reveal">
+              <h3 class="panel-title">Education &amp; Recognition</h3>
+              <div class="edu-header">
+                <div>
+                  <h4 class="edu-school">University of Toronto</h4>
+                  <p class="edu-degree">B.A.Sc. in Computer Engineering · High Honours</p>
+                  <p class="edu-detail">Minor in Engineering Business · CGPA 3.83 / 4.0</p>
+                </div>
+                <span class="edu-period">2010 — 2015</span>
+              </div>
+
+              <ul class="honors-list">
+                <li>
+                  <span><strong>University of Toronto Scholar</strong> &amp; Dean's Honours List</span>
+                  <span class="honor-year">2010–2015</span>
+                </li>
+                <li>
+                  <span><strong>Top 5 Finalist, UofTHacks</strong> (5 of 112 teams)</span>
+                  <span class="honor-year">2015</span>
+                </li>
+                <li>
+                  <span><strong>Top 5 Finalist, AngelHack Kuala Lumpur</strong> (5 of 50 teams)</span>
+                  <span class="honor-year">2014</span>
+                </li>
+                <li>
+                  <span><strong>Startup School Attendee</strong>, Y Combinator</span>
+                  <span class="honor-year">2013</span>
+                </li>
+                <li>
+                  <span><strong>DAAD Scholarship</strong> — Summer Research in Germany</span>
+                  <span class="honor-year">2012</span>
+                </li>
+                <li>
+                  <span><strong>Engineering Alumni Centennial Admission Scholarship</strong></span>
+                  <span class="honor-year">2010</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Technical Stack -->
+            <div class="panel reveal">
+              <h3 class="panel-title">Technical Toolkit</h3>
+              <div class="skills-groups">
+                <div class="skill-group">
+                  <h3>Languages</h3>
+                  <div class="tag-row">
+                    <span class="tag">Java</span>
+                    <span class="tag">Dart</span>
+                    <span class="tag">Go</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">C</span>
+                    <span class="tag">C++</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">SQL</span>
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                  </div>
+                </div>
+
+                <div class="skill-group">
+                  <h3>Mobile &amp; Client</h3>
+                  <div class="tag-row">
+                    <span class="tag">Flutter</span>
+                    <span class="tag">Android Native</span>
+                    <span class="tag">Chrome Extensions</span>
+                    <span class="tag">AngularJS</span>
+                  </div>
+                </div>
+
+                <div class="skill-group">
+                  <h3>Backend, Cloud &amp; Systems</h3>
+                  <div class="tag-row">
+                    <span class="tag">Distributed Systems</span>
+                    <span class="tag">Payments (UPI / PayNow)</span>
+                    <span class="tag">AWS</span>
+                    <span class="tag">Django</span>
+                    <span class="tag">PostgreSQL</span>
+                    <span class="tag">JUnit &amp; Mockito</span>
+                    <span class="tag">Git</span>
+                    <span class="tag">Linux / UNIX</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact-section" id="contact">
+        <div class="container">
+          <div class="contact-card reveal">
+            <div class="contact-copy">
+              <p class="section-eyebrow">Contact</p>
+              <h2>Let's connect</h2>
+              <p>
+                Always happy to chat about engineering leadership, payments and fintech
+                architecture, mobile systems, or interesting side projects.
+              </p>
+            </div>
+            <div class="contact-actions">
+              <a
+                class="btn btn-primary"
+                href="mailto:jianweichuah@gmail.com?subject=Hello%20Jian%20Wei!"
+                id="contact-email-btn"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                <span>jianweichuah@gmail.com</span>
+              </a>
+              <button type="button" class="btn btn-secondary" id="copy-email-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
+                <span id="copy-email-label">Copy Email</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
 
     <!-- Footer -->
-    <footer class="text-center">
-        <div class="footer">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-12">
-                        Jian Wei Chuah &copy; 2015
-                    </div>
-                </div>
-            </div>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>&copy; <span id="footer-year">2026</span> Jian Wei Chuah</span>
+        <div class="footer-links">
+          <a href="docs/JianWeiChuah_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+          <a href="https://github.com/jianweichuah" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/jianweichuah" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://twitter.com/jianweichuah" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="#top">Back to top ↑</a>
         </div>
+      </div>
     </footer>
 
-    <!-- Scroll to Top Button (Only visible on small and extra-small screen sizes) -->
-    <div class="scroll-top page-scroll visible-xs visible-sm">
-        <a class="btn btn-primary" href="#page-top">
-            <i class="fa fa-chevron-up"></i>
-        </a>
-    </div>
-
-    <!-- jQuery -->
-    <script src="js/jquery.js"></script>
-
-    <!-- Bootstrap Core JavaScript -->
-    <script src="js/bootstrap.min.js"></script>
-
-    <!-- Plugin JavaScript -->
-    <script src="http://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.3/jquery.easing.min.js"></script>
-    <script src="js/classie.js"></script>
-    <script src="js/cbpAnimatedHeader.js"></script>
-
-    <!-- Custom Theme JavaScript -->
-    <script src="js/freelancer.js"></script>
+    <script src="js/site.js" defer></script>
   </body>
 </html>
